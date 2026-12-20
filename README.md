@@ -51,6 +51,7 @@
 - [PoB.party](https://pob.party/) - Path of Building in the browser.
 - [WebPoB](https://webpob.pages.dev/) - Open-source Path of Building viewer and planner in the browser with pobb.in and poe.ninja import and passive tree diffing.
 - [PoE Simulator](https://www.reddit.com/r/pathofexile/comments/8i6vz6/i_made_poe_simulator_a_browser_based_simulacrum/) - In-browser Uber Elder fight simulator.
+- [PoE Atlas Tree Planner](https://poeatlasplanner.com/) - Browser-based planner for allocating and sharing Atlas passive trees.
 - [Mapwatch](https://mapwatch.erosson.org/) - Mapping statistics based on Client.txt.
 - [poe.watch](https://poe.watch/) - Economy overview.
 - [RePoE](https://github.com/brather1ng/RePoE) - Resources for tool developers.
