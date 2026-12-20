@@ -29,6 +29,7 @@
 
 - [poe.ninja](https://poe.ninja/) - Economic and build overview.
 - [Awakened PoE Trade](https://github.com/SnosMe/awakened-poe-trade) - In-game price checking using official trade data.
+- [ExileWorth](https://wild-butterfly.github.io/ExileWorth/) - In-game item price checks, saved search alerts and trade whispers on macOS and Windows.
 - [Craft of Exile](https://www.craftofexile.com/) - Mods and best crafting methods.
 - [PoEDB](https://poedb.tw/us/) - Database of game data extracted from the client.
 - [PoE Live Search Manager](https://github.com/5k-mirrors/poe-live-search-manager) - Desktop tool for managing live item searches and making instant offers without leaving the game.
