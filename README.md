@@ -48,7 +48,6 @@
 - [FilterBlade](http://www.filterblade.xyz/) - In-browser filter editor by NeverSink.
 - [Path of Building](https://github.com/Openarl/PathOfBuilding) - Offline build planner.
 - [Path of Building Community Edition](https://github.com/PathOfBuildingCommunity/PathOfBuilding) - Community-maintained version of Path of Building including extra features.
-- [PoB.party](https://pob.party/) - Path of Building in the browser.
 - [WebPoB](https://webpob.pages.dev/) - Open-source Path of Building viewer and planner in the browser with pobb.in and poe.ninja import and passive tree diffing.
 - [PoE Simulator](https://www.reddit.com/r/pathofexile/comments/8i6vz6/i_made_poe_simulator_a_browser_based_simulacrum/) - In-browser Uber Elder fight simulator.
 - [PoE Atlas Tree Planner](https://poeatlasplanner.com/) - Browser-based planner for allocating and sharing Atlas passive trees.
@@ -61,6 +60,7 @@
 - [PoeMap](https://poemap.live/) - Exchange maps.
 - [Unique rarity tires](https://www.reddit.com/r/pathofexile/comments/957bex/constructing_a_unique_rarity_tier_list_using/) - Tiered list of uniques based on perandus coin prices.
 - [PoE-Leveling-Guide](https://github.com/JusKillmeQik/LevelingGuide) - Display zone layouts, quests, gems and notes during leveling.
+- [Exiles Base](https://exilesbase.com/poe1) - Prices, passive tree and atlas planners, regex and loot filters in one place.
 
 ## Items
 
