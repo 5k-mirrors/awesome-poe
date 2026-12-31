@@ -61,6 +61,7 @@
 - [Unique rarity tires](https://www.reddit.com/r/pathofexile/comments/957bex/constructing_a_unique_rarity_tier_list_using/) - Tiered list of uniques based on perandus coin prices.
 - [PoE-Leveling-Guide](https://github.com/JusKillmeQik/LevelingGuide) - Display zone layouts, quests, gems and notes during leveling.
 - [Exiles Base](https://exilesbase.com/poe1) - Prices, passive tree and atlas planners, regex and loot filters in one place.
+- [Exile Radar](https://exileradar.com/poe1) - Currency Exchange tracker with hourly volume-weighted ratios, typical daily ranges and liquidity tiers from the official GGG feed.
 
 ## Items
 
